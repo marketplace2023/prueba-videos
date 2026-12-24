@@ -1,0 +1,57 @@
+{
+  "headline": "Del manga al anime",
+  "series": "Frieren",
+  "chapter": "Cap. 30",
+  "episode": "Ep. 14",
+  "cover": {
+    "manga": "vineta.jpg",
+    "anime": "anillo.jpg",
+    "manga_crop": {"focus": [0.51, 0.6], "zoom": 0},
+    "anime_crop": {"focus": [0.5, 0.5], "zoom": 0},
+    "title": "El anillo",
+    "question": "La misma escena.\n*¿Otro ritmo?*",
+    "tag": "Del manga al anime · Cap. 30 ↔ Ep. 14"
+  },
+  "scenes": [
+    {
+      "layout": "split",
+      "kicker": "El caso",
+      "title": "Una escena, dos ritmos",
+      "images": ["vineta.jpg", "anillo.jpg"],
+      "crops": [{"focus": [0.51, 0.6], "zoom": 0}, {"focus": [0.5, 0.5], "zoom": 0}],
+      "voice": "voz-1.mp3",
+      "captions": ["Así cambia *el anillo de Frieren* del manga al anime."]
+    },
+    {
+      "layout": "manga",
+      "kicker": "Diferencia 1 · El encuadre",
+      "title": "La viñeta",
+      "images": ["vineta.jpg", "anillo.jpg"],
+      "crops": [{"focus": [0.51, 0.69], "zoom": 0.1}, {"focus": [0.5, 0.5], "zoom": 0}],
+      "voice": "voz-2.mp3",
+      "reveal_at": 2.6,
+      "captions": ["En papel, Frieren y Himmel comparten la plaza en *una sola imagen*."]
+    },
+    {
+      "layout": "anime",
+      "kicker": "Diferencia 2 · La luz",
+      "title": "El plano",
+      "images": ["vineta.jpg", "anillo.jpg"],
+      "crops": [{"focus": [0.51, 0.6], "zoom": 0}, {"focus": [0.5, 0.5], "zoom": 0}],
+      "voice": "voz-3.mp3",
+      "reveal_at": 1.2,
+      "captions": ["El anime sostiene el gesto y lo baña de *luz de atardecer*."]
+    },
+    {
+      "layout": "wipe",
+      "kicker": "El veredicto",
+      "title": "La pausa",
+      "images": ["vineta.jpg", "anillo.jpg"],
+      "crops": [{"focus": [0.51, 0.6], "zoom": 0}, {"focus": [0.5, 0.5], "zoom": 0}],
+      "voice": "voz-4.mp3",
+      "wipe_at": 1.0,
+      "captions": ["Reconocemos la misma postura.", "En pantalla, podemos *quedarnos un poco más*."],
+      "statement": {"text": "La misma postura.", "accent": "Un poco más de tiempo.", "caption": 1}
+    }
+  ]
+}
