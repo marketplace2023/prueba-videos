@@ -1,0 +1,214 @@
+{
+  "headline": "Curiosidades",
+  "series": "Attack on Titan",
+  "accent": "#e0692f",
+  "voice": "voz-completa.wav",
+  "tail": 1.3,
+  "cover": {
+    "image": "00-portada-montaje.png",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "title": "Existe",
+    "question": "La ciudad de Attack on Titan\n*está en un cráter.*"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "hook",
+      "title": "La ciudad amurallada es real",
+      "images": [
+        "00-gancho-montaje.png"
+      ],
+      "captions": [
+        "¿Sabías que la ciudad amurallada de *Attack on Titan*…",
+        "…*existe en la vida real*…",
+        "…y está construida dentro del *cráter de un meteorito*?"
+      ],
+      "caption_starts": [
+        0,
+        2.85,
+        3.88
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "start": 6.95,
+      "layout": "zoom",
+      "kicker": "Baviera, Alemania",
+      "title": "Se llama Nördlingen",
+      "images": [
+        "02-nordlingen-aerea.jpg"
+      ],
+      "captions": [
+        "Se llama *Nördlingen*…",
+        "…una pequeña ciudad medieval en *Baviera, Alemania*.",
+        "Rodeada por completo por una *muralla circular intacta*…"
+      ],
+      "caption_starts": [
+        0.0,
+        1.85,
+        4.75
+      ],
+      "focus": [
+        0.95,
+        0.5
+      ],
+      "lens": {
+        "at": 5.9,
+        "center": [
+          0.865,
+          0.565
+        ],
+        "zoom": 2.4,
+        "radius": 220,
+        "pos": [
+          330,
+          880
+        ],
+        "label": "La muralla"
+      }
+    },
+    {
+      "start": 14.85,
+      "layout": "fact",
+      "kicker": "El parecido",
+      "title": "Como Shiganshina",
+      "images": [
+        "04-comparacion.png"
+      ],
+      "captions": [
+        "…y *tejados rojizos* casi idénticos…",
+        "…al distrito de *Shiganshina*."
+      ],
+      "caption_starts": [
+        0,
+        2.35
+      ],
+      "tilt": -1.2
+    },
+    {
+      "start": 18.95,
+      "layout": "fact",
+      "kicker": "Hajime Isayama",
+      "title": "El encierro de su pueblo",
+      "images": [
+        "05-shiganshina-muralla.png"
+      ],
+      "captions": [
+        "Hajime Isayama tomó la *sensación de encierro*…",
+        "…de su pueblo natal, *rodeado de montañas* en Japón.",
+        "El parecido visual con *Nördlingen*…",
+        "…volvió a esta ciudad *famosa entre los fans*."
+      ],
+      "caption_starts": [
+        0.0,
+        2.95,
+        5.95,
+        7.7
+      ],
+      "focus": [
+        0.4,
+        0.1
+      ],
+      "source": "Isayama, entrevista NHK, 2018"
+    },
+    {
+      "start": 29.75,
+      "layout": "fact",
+      "kicker": "Hace 15 millones de años",
+      "title": "La historia real",
+      "images": [
+        "07-crater-satelite.jpg"
+      ],
+      "captions": [
+        "Pero su *historia real*…",
+        "…es todavía *más increíble* que la ficción.",
+        "Hace *millones de años*, un asteroide impactó ahí…",
+        "…y formó un cráter de casi *25 kilómetros*."
+      ],
+      "caption_starts": [
+        0.0,
+        1.0,
+        3.55,
+        7.65
+      ],
+      "source": "ESA",
+      "stamp": {
+        "text": "25 km",
+        "at": 9.4,
+        "pos": [
+          790,
+          1150
+        ]
+      }
+    },
+    {
+      "start": 41.05,
+      "layout": "zoom",
+      "kicker": "Iglesia de San Jorge",
+      "title": "72.000 toneladas de diamantes",
+      "images": [
+        "09-iglesia-san-jorge.jpg"
+      ],
+      "captions": [
+        "La explosión *comprimió la roca*…",
+        "…y creó unas 72.000 toneladas de *diamantes microscópicos*…",
+        "…que los habitantes usaron *sin saberlo*…",
+        "…para levantar *sus casas y su iglesia*."
+      ],
+      "caption_starts": [
+        0.0,
+        1.85,
+        6.05,
+        8.35
+      ],
+      "source": "Wikipedia: Nördlinger Ries",
+      "focus": [
+        0.576,
+        0.5
+      ],
+      "lens": {
+        "at": 4.6,
+        "center": [
+          0.5,
+          0.5
+        ],
+        "zoom": 2.4,
+        "radius": 220,
+        "pos": [
+          770,
+          960
+        ],
+        "label": "Suevita con diamantes"
+      }
+    },
+    {
+      "start": 51.65,
+      "layout": "fact",
+      "kicker": "Agosto de 1970",
+      "title": "El Apollo 14 entrenó aquí",
+      "images": [
+        "10-apollo14-1970.jpg"
+      ],
+      "captions": [
+        "Incluso los *astronautas del programa Apollo*…",
+        "…entrenaron aquí *antes de viajar al espacio*."
+      ],
+      "caption_starts": [
+        0,
+        2.35
+      ],
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "tilt": 1.4,
+      "source": "Cráter de Ries, 1970"
+    }
+  ]
+}
