@@ -1,0 +1,197 @@
+{
+  "headline": "Curiosidades",
+  "series": "Doraemon",
+  "accent": "cyan",
+  "voice": "voz-completa.wav",
+  "tail": 1.0,
+  "cover": {
+    "image": "07-ilustracion-1973.png",
+    "focus": [
+      0.5,
+      0.45
+    ],
+    "title": "Perdido",
+    "question": "El primer Doraemon\n*desapareció.*",
+    "stamp": "1973"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "hook",
+      "title": "El Doraemon que se perdió",
+      "images": [
+        "01-portada-voleibol.png"
+      ],
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "captions": [
+        "Antes del Doraemon *que todos conocemos*…",
+        "…existió una *versión perdida* que casi nadie volvió a ver."
+      ],
+      "caption_starts": [
+        0,
+        2.2
+      ]
+    },
+    {
+      "start": 5.85,
+      "layout": "fact",
+      "kicker": "Abril de 1973",
+      "title": "Estreno en Nippon TV",
+      "images": [
+        "02-anuncio-prensa-1973.png"
+      ],
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "source": "Anuncio de prensa, 1973",
+      "captions": [
+        "En abril de *1973*…",
+        "…Nippon TV estrenó la primera adaptación *del gato cósmico*.",
+        "Producida por *Nippon Telemovie Productions*."
+      ],
+      "caption_starts": [
+        0,
+        2.3,
+        6.2
+      ]
+    },
+    {
+      "start": 17.85,
+      "layout": "fact",
+      "kicker": "Solo seis meses",
+      "title": "26 episodios",
+      "images": [
+        "03-titulo-apertura.png"
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "tilt": -1.5,
+      "source": "Doraemon Wiki",
+      "captions": [
+        "*26 episodios* divididos en 52 segmentos…",
+        "…y terminó en *septiembre* de ese mismo año."
+      ],
+      "caption_starts": [
+        0,
+        3.5
+      ]
+    },
+    {
+      "start": 23.7,
+      "layout": "fact",
+      "kicker": "El reparto",
+      "title": "Dos voces para Doraemon",
+      "images": [
+        "04-doraemon-1973.png"
+      ],
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "source": "Doraemon Wiki",
+      "captions": [
+        "Lo más increíble *estaba en el reparto*.",
+        "Doraemon tuvo la voz de *Kōsei Tomita*…",
+        "…y luego pasó a *Masako Nozawa*…",
+        "…la futura voz de Goku."
+      ],
+      "caption_starts": [
+        0,
+        2.3,
+        5.85,
+        7.8
+      ],
+      "statement": {
+        "text": "La futura voz",
+        "accent": "de Goku.",
+        "caption": 3
+      },
+      "tilt": -1.0
+    },
+    {
+      "start": 32.85,
+      "layout": "fact",
+      "kicker": "El mismo año",
+      "title": "Bancarrota",
+      "images": [
+        "05-doraemon-nobita.png"
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "source": "Doraemon Wiki",
+      "captions": [
+        "Pero el estudio *se declaró en bancarrota* ese mismo año."
+      ],
+      "caption_starts": [
+        0
+      ]
+    },
+    {
+      "start": 35.8,
+      "layout": "fact",
+      "kicker": "El material",
+      "title": "Rollos dispersos",
+      "images": [
+        "06-celula-original.png"
+      ],
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "tilt": 1.5,
+      "source": "Doraemon Wiki",
+      "captions": [
+        "Las repeticiones *se detuvieron*…",
+        "…los rollos *se dispersaron*…",
+        "…y la versión de *1979* terminó sepultando el original."
+      ],
+      "caption_starts": [
+        0,
+        1.9,
+        3.2
+      ]
+    },
+    {
+      "start": 43.7,
+      "layout": "versus",
+      "kicker": "Lo que queda",
+      "title": "Un anime fantasma",
+      "images": [
+        "07-ilustracion-1973.png"
+      ],
+      "versus": {
+        "myth": "Un Doraemon más",
+        "truth": "Un anime fantasma",
+        "at": 3.9
+      },
+      "stamp": {
+        "text": "Perdido",
+        "at": 4.7,
+        "pos": [
+          790,
+          600
+        ]
+      },
+      "captions": [
+        "Hoy solo sobreviven *fragmentos*, audios…",
+        "…y parte de *la apertura*.",
+        "Una *pieza fantasma* de la historia del anime…",
+        "…que desapareció *en el tiempo*."
+      ],
+      "caption_starts": [
+        0,
+        2.7,
+        4.2,
+        6.4
+      ]
+    }
+  ]
+}
