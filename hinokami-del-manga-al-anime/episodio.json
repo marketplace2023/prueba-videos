@@ -1,0 +1,212 @@
+{
+  "headline": "Del manga al anime",
+  "series": "Kimetsu no Yaiba",
+  "chapter": "Cap. 40",
+  "episode": "Ep. 19",
+  "cover": {
+    "manga": "03-manga-hinokami-kagura-cap40.png",
+    "anime": "03-anime-hinokami-kagura-ep19.png",
+    "manga_crop": {
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "zoom": 0
+    },
+    "anime_crop": {
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "zoom": 0.05
+    },
+    "title": "Hinokami",
+    "question": "19 páginas de manga.\n*¿Qué le añadió el anime?*",
+    "tag": "Del manga al anime · Cap. 40 ↔ Ep. 19"
+  },
+  "scenes": [
+    {
+      "layout": "split",
+      "kicker": "El caso",
+      "title": "Hinokami",
+      "images": [
+        "01-manga-decapitacion-cap40.png",
+        "01-anime-decapitacion-ep19.png"
+      ],
+      "crops": [
+        {
+          "focus": [
+            0.5,
+            0.62
+          ],
+          "zoom": 0
+        },
+        {
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "zoom": 0
+        }
+      ],
+      "manga_label": "Manga · Cap. 40",
+      "anime_label": "Anime · Ep. 19",
+      "captions": [
+        "*Diecinueve páginas.*",
+        "El capítulo 40 de Kimetsu no Yaiba…",
+        "…se convirtió en el *episodio 19: Hinokami*.",
+        "¿Qué le añadió *Ufotable*?"
+      ],
+      "caption_starts": [
+        0,
+        1.3,
+        4.4,
+        8.0
+      ],
+      "statement": {
+        "text": "19 páginas.",
+        "accent": "¿Qué añadió el anime?",
+        "at": 7.7
+      },
+      "start": 0
+    },
+    {
+      "layout": "wipe",
+      "kicker": "Diferencia 1 · El recuerdo",
+      "title": "El padre baila",
+      "images": [
+        "02-manga-tanjuro-cap40.png",
+        "02-anime-tanjuro-kagura-ep19.png"
+      ],
+      "crops": [
+        {
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "zoom": 0
+        },
+        {
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "zoom": 0
+        }
+      ],
+      "wipe_at": 4.35,
+      "captions": [
+        "En el manga, el recuerdo cabe en *unas viñetas*.",
+        "El anime lo pone a *bailar en la nieve*.",
+        "Una respiración que *nunca se cansa*."
+      ],
+      "caption_starts": [
+        0,
+        4.4,
+        6.0
+      ],
+      "start": 9.6
+    },
+    {
+      "layout": "manga",
+      "kicker": "Diferencia 2 · La danza",
+      "title": "El agua arde",
+      "images": [
+        "03-manga-hinokami-kagura-cap40.png",
+        "03-anime-hinokami-kagura-ep19.png"
+      ],
+      "crops": [
+        {
+          "focus": [
+            0.5,
+            0.3
+          ],
+          "zoom": 0
+        },
+        {
+          "focus": [
+            0.45,
+            0.5
+          ],
+          "zoom": 0
+        }
+      ],
+      "reveal_at": 5.85,
+      "captions": [
+        "Entonces llega el golpe.",
+        "En el papel: un *círculo de llamas* con su nombre.",
+        "En pantalla, *el agua se enciende*."
+      ],
+      "caption_starts": [
+        0,
+        1.85,
+        5.85
+      ],
+      "start": 19.25
+    },
+    {
+      "layout": "anime",
+      "kicker": "Diferencia 3 · La sangre",
+      "title": "¡Bakketsu!",
+      "images": [
+        "04-manga-bakketsu-cap40.png",
+        "04-anime-bakketsu-ep19.png"
+      ],
+      "crops": [
+        {
+          "focus": [
+            0.8,
+            1.0
+          ],
+          "zoom": 0.75
+        },
+        {
+          "focus": [
+            0.4,
+            0.5
+          ],
+          "zoom": 0
+        }
+      ],
+      "reveal_at": 4.95,
+      "captions": [
+        "Nezuko despierta con *la voz de su madre*.",
+        "Quema los hilos de Rui *con su sangre*.",
+        "En el manga, un solo grito: *¡Bakketsu!*"
+      ],
+      "caption_starts": [
+        0,
+        2.5,
+        4.95
+      ],
+      "start": 28.35
+    },
+    {
+      "layout": "recap",
+      "kicker": "El veredicto",
+      "title": "Una canción",
+      "images": [
+        "01-manga-decapitacion-cap40.png",
+        "01-anime-decapitacion-ep19.png"
+      ],
+      "captions": [
+        "La gran diferencia: *una canción*.",
+        "*Kamado Tanjiro no Uta*, de Go Shiina, entra en plena pelea.",
+        "Los hechos son *los mismos*."
+      ],
+      "caption_starts": [
+        0,
+        3.15,
+        7.55
+      ],
+      "statement": {
+        "text": "El manga te deja imaginarlo.",
+        "accent": "El anime decidió cómo suena.",
+        "at": 9.1
+      },
+      "start": 36.3
+    }
+  ],
+  "voice": "voz-completa.wav",
+  "tail": 1.3
+}
