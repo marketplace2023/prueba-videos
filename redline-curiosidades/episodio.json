@@ -1,0 +1,212 @@
+{
+  "headline": "Curiosidades",
+  "series": "Redline",
+  "accent": "crimson",
+  "voice": "voz-completa.wav",
+  "tail": 1.0,
+  "cover": {
+    "image": "01-trans-am-carrera.png",
+    "focus": [
+      0.45,
+      0.6
+    ],
+    "title": "A mano",
+    "question": "Siete años y 100.000 dibujos\n*para una sola carrera.*",
+    "stamp": "Redline"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "hook",
+      "title": "Siete años dibujando a mano",
+      "images": [
+        "01-trans-am-carrera.png"
+      ],
+      "focus": [
+        0.45,
+        0.6
+      ],
+      "captions": [
+        "¿Sabías que una película de anime *tardó siete años* en hacerse…",
+        "…y se dibujó casi *a mano*, con más de *100.000 fotogramas*?"
+      ],
+      "caption_starts": [
+        0,
+        3.8
+      ]
+    },
+    {
+      "start": 8.1,
+      "layout": "fact",
+      "kicker": "Madhouse · 2009",
+      "title": "Se llama Redline",
+      "images": [
+        "02-poster.png"
+      ],
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "source": "Festival de Locarno, 2009",
+      "captions": [
+        "Se llama *Redline*, del estudio Madhouse…",
+        "…estrenada en el *Festival de Locarno* en 2009…",
+        "…y en los cines de Japón en *2010*."
+      ],
+      "caption_starts": [
+        0,
+        2.8,
+        5.3
+      ]
+    },
+    {
+      "start": 15.75,
+      "layout": "versus",
+      "kicker": "La apuesta",
+      "title": "La locura contraria",
+      "images": [
+        "03-jp-trans-am.png"
+      ],
+      "versus": {
+        "myth": "Autos en 3D",
+        "truth": "Todo a mano",
+        "at": 8.6
+      },
+      "captions": [
+        "Mientras toda la industria *migraba al 3D*…",
+        "…para animar autos y explosiones…",
+        "…Takeshi Koike y Katsuhito Ishii…",
+        "…apostaron por *la locura contraria*."
+      ],
+      "caption_starts": [
+        0,
+        2.5,
+        4.6,
+        8.0
+      ]
+    },
+    {
+      "start": 25.8,
+      "layout": "zoom",
+      "kicker": "Cada fotograma",
+      "title": "Sombras de cómic",
+      "images": [
+        "04-sweet-jp.png"
+      ],
+      "focus": [
+        0.78,
+        0.45
+      ],
+      "lens": {
+        "at": 2.6,
+        "center": [
+          0.79,
+          0.42
+        ],
+        "zoom": 1.8,
+        "radius": 200,
+        "pos": [
+          300,
+          930
+        ],
+        "label": "Sombra negra"
+      },
+      "source": "Redline · Madhouse",
+      "captions": [
+        "Dibujar a mano *cada vehículo*…",
+        "…cada *sombra negra* al estilo cómic…",
+        "…y cada *deformación* por velocidad."
+      ],
+      "caption_starts": [
+        0,
+        2.5,
+        4.9
+      ]
+    },
+    {
+      "start": 32.6,
+      "layout": "fact",
+      "kicker": "102 minutos",
+      "title": "Pura adrenalina",
+      "images": [
+        "05-gori-rider.png"
+      ],
+      "focus": [
+        0.55,
+        0.45
+      ],
+      "tilt": -1.5,
+      "captions": [
+        "El resultado: *102 minutos* de pura adrenalina.",
+        "Takeshi Koike la definió años después…",
+        "…como *un milagro* que ya no cree poder repetir."
+      ],
+      "caption_starts": [
+        0,
+        4.0,
+        6.4
+      ],
+      "statement": {
+        "text": "Un milagro",
+        "accent": "imposible de repetir.",
+        "caption": 2
+      }
+    },
+    {
+      "start": 41.5,
+      "layout": "fact",
+      "kicker": "Taquilla",
+      "title": "Del fracaso al culto",
+      "images": [
+        "06-trans-am-destruido.png"
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "tilt": 1.5,
+      "captions": [
+        "Irónicamente, Redline *fracasó en taquilla*…",
+        "…pero el tiempo la convirtió en *obra de culto*."
+      ],
+      "caption_starts": [
+        0,
+        3.8
+      ],
+      "stamp": {
+        "text": "Culto",
+        "at": 5.6,
+        "pos": [
+          790,
+          600
+        ]
+      }
+    },
+    {
+      "start": 48.45,
+      "layout": "fact",
+      "kicker": "La meta",
+      "title": "Velocidad a mano",
+      "images": [
+        "07-meta-redline.png"
+      ],
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "captions": [
+        "Porque en el anime, cuando la velocidad *se dibuja a mano*…",
+        "…*no envejece jamás*."
+      ],
+      "caption_starts": [
+        0,
+        3.2
+      ],
+      "statement": {
+        "text": "No envejece",
+        "accent": "jamás.",
+        "caption": 1
+      }
+    }
+  ]
+}
