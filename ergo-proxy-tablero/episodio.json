@@ -1,0 +1,291 @@
+{
+ "headline": "Nada es casualidad",
+ "series": "Ergo Proxy",
+ "accent": "crimson",
+ "voice": "voz-completa.wav",
+ "tail": 1.6,
+ "cover": {
+  "title": "Ergo Proxy",
+  "question": "Seis pistas.\n*Un mapa filosófico.*",
+  "tag": "Tablero de conexiones · Ergo Proxy",
+  "stamp": "Caso abierto"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "kicker": "Pista 1 · La inspectora",
+   "title": "Nada es casualidad",
+   "label": "Re-l Mayer",
+   "images": [
+    "re-l-mayer.png"
+   ],
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "mark": {
+    "at": 1.9,
+    "center": [
+     0.65,
+     0.48
+    ],
+    "radius": 0.17
+   },
+   "stamp": {
+    "text": "Año 2006",
+    "at": 8.1
+   },
+   "captions": [
+    "¿Sabías que en *Ergo* *Proxy* casi ningún nombre es casualidad?",
+    "Hasta las *estatuas* *del* *gobierno* esconden un mapa filosófico.",
+    "Estrenada en *febrero* *de* *2006* por el estudio *Manglobe*.",
+    "Dirección: *Shukō* *Murase*. Guion: *Dai* *Satō*."
+   ],
+   "caption_starts": [
+    0,
+    3.14,
+    6.95,
+    10.2
+   ],
+   "pin": [
+    560,
+    650
+   ]
+  },
+  {
+   "start": 13.5,
+   "kicker": "Pista 2 · Romdo",
+   "title": "La ciudad cúpula",
+   "label": "Romdo",
+   "images": [
+    "romdeau.png"
+   ],
+   "mark": {
+    "at": 6.1,
+    "center": [
+     0.49,
+     0.25
+    ],
+    "radius": 0.11
+   },
+   "stamp": {
+    "text": "Razón de ser",
+    "at": 10.0,
+    "pos": [
+     735,
+     1215
+    ]
+   },
+   "captions": [
+    "Una joya cyberpunk de *23* *episodios*…",
+    "…con capas que *pocos* *notan* al primer vistazo.",
+    "En la ciudad cúpula de *Romdo*…",
+    "…la paz depende de que cada ciudadano cumpla su *razón* *de* *ser*…",
+    "…*sin* *hacer* *preguntas*."
+   ],
+   "caption_starts": [
+    0,
+    2.55,
+    5.6,
+    7.45,
+    10.78
+   ],
+   "pin": [
+    1640,
+    610
+   ]
+  },
+  {
+   "start": 25.75,
+   "kicker": "Pista 3 · El virus",
+   "title": "Pienso, luego existo",
+   "label": "Cogito",
+   "images": [
+    "cogito.png"
+   ],
+   "mark": {
+    "at": 8.2,
+    "center": [
+     0.69,
+     0.5
+    ],
+    "radius": 0.13
+   },
+   "stamp": {
+    "text": "Despiertan",
+    "at": 9.85
+   },
+   "captions": [
+    "Ese orden se quiebra con el *virus* *Cogito*…",
+    "…bautizado así por la famosa frase de *René* *Descartes*.",
+    "*«Pienso,* *luego* *existo.»*",
+    "Cuando los androides *AutoReiv* se infectan…",
+    "…despiertan *conciencia* *propia*…",
+    "…y exponen lo frágil de esa *supuesta* *utopía*."
+   ],
+   "caption_starts": [
+    0,
+    2.55,
+    5.65,
+    7.45,
+    9.8,
+    11.25
+   ],
+   "pin": [
+    1640,
+    1440
+   ]
+  },
+  {
+   "start": 40.15,
+   "kicker": "Pista 4 · El consejo",
+   "title": "Cuatro filósofos",
+   "label": "Estatuas",
+   "images": [
+    "estatuas-dos.png"
+   ],
+   "links": [
+    1,
+    2
+   ],
+   "mark": {
+    "at": 5.75,
+    "center": [
+     0.18,
+     0.42
+    ],
+    "radius": 0.16
+   },
+   "stamp": {
+    "text": "4 voces",
+    "at": 6.15
+   },
+   "captions": [
+    "El guiño más audaz está en *el* *consejo* que gobierna Romdo.",
+    "El regente *Donov* *Mayer* habla mediante cuatro estatuas…",
+    "…inspiradas en esculturas de *Miguel* *Ángel*.",
+    "Se llaman *Derrida*…",
+    "…*Lacan*…",
+    "…*Husserl* y *Berkeley*."
+   ],
+   "caption_starts": [
+    0,
+    3.5,
+    6.7,
+    8.7,
+    10.3,
+    11.25
+   ],
+   "pin": [
+    560,
+    1480
+   ]
+  },
+  {
+   "start": 52.8,
+   "kicker": "Pista 5 · El código",
+   "title": "Re-l 124C41+",
+   "label": "124C 41+",
+   "images": [
+    "ralph-124c41.png"
+   ],
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "links": [
+    0,
+    3
+   ],
+   "mark": {
+    "at": 9.8,
+    "center": [
+     0.65,
+     0.75
+    ],
+    "radius": 0.21
+   },
+   "stamp": {
+    "text": "Homenaje",
+    "at": 7.1,
+    "pos": [
+     770,
+     1215
+    ]
+   },
+   "captions": [
+    "Incluso el nombre de la inspectora *Re-l* *Mayer*…",
+    "…aparece ligado al código *124C41+*.",
+    "Un homenaje directo a la novela pionera de *ciencia* *ficción*…",
+    "…*«Ralph* *124C* *41+»*, de 1911."
+   ],
+   "caption_starts": [
+    0,
+    2.6,
+    6.9,
+    9.75
+   ],
+   "pin": [
+    560,
+    2280
+   ]
+  },
+  {
+   "start": 67.15,
+   "kicker": "Pista 6 · El ending",
+   "title": "Un androide paranoico",
+   "label": "Paranoid Android",
+   "images": [
+    "paranoid-android.jpg"
+   ],
+   "focus": [
+    0.5,
+    0
+   ],
+   "links": [
+    2,
+    4
+   ],
+   "mark": {
+    "at": 2.8,
+    "center": [
+     0.22,
+     0.15
+    ],
+    "radius": 0.19
+   },
+   "captions": [
+    "Hasta su *cierre* *musical* guarda historia.",
+    "La serie usó *«Paranoid* *Android»*, de Radiohead…",
+    "…aunque algunas plataformas tuvieron que cambiarlo *por* *derechos*."
+   ],
+   "caption_starts": [
+    0,
+    2.15,
+    4.85
+   ],
+   "pin": [
+    1640,
+    2250
+   ]
+  },
+  {
+   "start": 74.75,
+   "kicker": "Conclusión",
+   "title": "El mapa filosófico",
+   "statement": {
+    "text": "Cuando empiezas a pensar",
+    "accent": "por ti mismo.",
+    "at": 5.55
+   },
+   "captions": [
+    "Ergo Proxy no es solo un *misterio* *futurista*…",
+    "…sino un *espejo* *incómodo* sobre qué pasa…"
+   ],
+   "caption_starts": [
+    0,
+    2.9
+   ]
+  }
+ ]
+}
