@@ -1,0 +1,205 @@
+{
+  "headline": "Curiosidades",
+  "series": "Slam Dunk",
+  "style": "manga",
+  "accent": "#e23a1e",
+  "voice": "voz-completa.wav",
+  "tail": 1.8,
+  "cover": {
+    "image": "00-portada-sakuragi.png",
+    "color": true,
+    "focus": [
+      0.86,
+      0.3
+    ],
+    "title": "170M",
+    "question": "El manga que cambió\n*el baloncesto en Japón.*"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "hook",
+      "title": "Cambió el baloncesto japonés",
+      "images": [
+        "01-mate-gancho.png"
+      ],
+      "captions": [
+        "¿Sabías que un *manga de los 90*…",
+        "…cambió para siempre el *baloncesto en Japón*…",
+        "…y terminó creando una *beca oficial* para jugar en Estados Unidos?"
+      ],
+      "caption_starts": [
+        0,
+        1.8,
+        4.25
+      ],
+      "focus": [
+        0.02,
+        0.5
+      ]
+    },
+    {
+      "start": 8.0,
+      "layout": "fact",
+      "kicker": "Antes de 1990",
+      "title": "Mandaba el béisbol",
+      "images": [
+        "02-final-escolar-koshien.jpg"
+      ],
+      "captions": [
+        "Antes de *Slam Dunk*…",
+        "…el *béisbol y el fútbol* dominaban casi por completo…",
+        "…el deporte juvenil japonés."
+      ],
+      "caption_starts": [
+        0.0,
+        1.6,
+        4.2
+      ],
+      "source": "Foto: final escolar en Koshien · Ogiyoshisan"
+    },
+    {
+      "start": 13.95,
+      "layout": "fact",
+      "kicker": "Capítulo 1 · 1990",
+      "title": "Llega Slam Dunk",
+      "images": [
+        "03-capitulo-1.png"
+      ],
+      "captions": [
+        "Pero cuando *Takehiko Inoue* publicó su historia…",
+        "…en la *Weekly Shonen Jump*, entre 1990 y 1996…",
+        "…las canchas escolares *se llenaron de golpe*."
+      ],
+      "caption_starts": [
+        0.0,
+        2.45,
+        7.45
+      ],
+      "color": true,
+      "focus": [
+        0.1,
+        0.3
+      ],
+      "stamp": {
+        "text": "¡De golpe!",
+        "at": 8.95,
+        "pos": [
+          740,
+          1110
+        ]
+      }
+    },
+    {
+      "start": 23.75,
+      "layout": "fact",
+      "kicker": "Copias en circulación",
+      "title": "Fenómeno mundial",
+      "images": [
+        "04-todos.png"
+      ],
+      "captions": [
+        "Superó los *100 millones* de copias en Japón…",
+        "…y más de *170 millones* en todo el mundo."
+      ],
+      "caption_starts": [
+        0.0,
+        3.05
+      ],
+      "color": true,
+      "source": "Wikipedia: Slam Dunk",
+      "stamp": {
+        "text": "+170 millones",
+        "at": 3.8,
+        "pos": [
+          600,
+          640
+        ]
+      }
+    },
+    {
+      "start": 30.18,
+      "layout": "fact",
+      "kicker": "Desde 2006",
+      "title": "La beca Slam Dunk",
+      "images": [
+        "05-sawakita.png"
+      ],
+      "captions": [
+        "En agradecimiento al deporte, Inoue creó la *beca Slam Dunk*…",
+        "…que financia *un año* en una preparatoria de baloncesto…",
+        "…en *Estados Unidos* a jóvenes japoneses con talento."
+      ],
+      "caption_starts": [
+        0.0,
+        4.12,
+        6.92
+      ],
+      "focus": [
+        1,
+        0.1
+      ],
+      "source": "slamdunk-movie.jp",
+      "stamp": {
+        "text": "¡A EE. UU.!",
+        "at": 7.1,
+        "pos": [
+          330,
+          1080
+        ]
+      }
+    },
+    {
+      "start": 40.1,
+      "layout": "fact",
+      "kicker": "Año 2010",
+      "title": "Honor oficial",
+      "images": [
+        "06-equipos.png"
+      ],
+      "captions": [
+        "En 2010, la *Asociación de Baloncesto de Japón*…",
+        "…lo condecoró por *popularizar el deporte*."
+      ],
+      "caption_starts": [
+        0.0,
+        3.1
+      ],
+      "focus": [
+        0.5,
+        0.75
+      ],
+      "source": "Wikipedia: Takehiko Inoue"
+    },
+    {
+      "start": 46.7,
+      "layout": "versus",
+      "title": "Papel y tinta",
+      "images": [
+        "02-final-escolar-koshien.jpg",
+        "07-mate-akagi.png"
+      ],
+      "captions": [
+        "Porque a veces *una viñeta en papel*…",
+        "…logra lo que *ningún estadio* pudo hacer solo."
+      ],
+      "caption_starts": [
+        0.0,
+        2.0
+      ],
+      "versus": {
+        "focus": [
+          0.9,
+          0.12
+        ],
+        "myth": "Un estadio",
+        "truth": "Una viñeta",
+        "labels": [
+          "Cemento",
+          "Tinta"
+        ],
+        "at": 3.3
+      }
+    }
+  ]
+}
