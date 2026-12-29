@@ -1,0 +1,16 @@
+{
+ "series": "Ranking", "accent": "gold", "theme": "noche",
+ "caption": "Waifus que llevan siglos vivas… y no se les nota. ⏳\n\nEl orden va por la edad mínima que se conoce de cada una: algunas pueden ser aún mayores.\n\n¿A quién añadirías? Te leo en comentarios.\n\nGuárdalo y mándaselo a quien siempre dice que Frieren es la más vieja.\n\n#Anime #Waifu #Frieren #Bleach #DragonBallSuper #KimetsuNoYaiba #FullmetalAlchemist #Monogatari #Fate #ExpedienteAnime",
+ "slides": [
+  {"type": "portada", "kicker": "Ranking por edad", "title": "Las waifus más longevas", "text": "Frieren *no* es la número 1", "images": ["frieren-portada.png"], "focus": [0.42, 0.5]},
+  {"type": "dato", "number": "UNOS 400 AÑOS", "kicker": "Nº 7 · Fullmetal Alchemist", "title": "Lust", "text": "En el manga y en Brotherhood es la *segunda homúnculo* más antigua que creó Padre.", "images": ["lust.png"], "focus": [0.5, 0.03]},
+  {"type": "dato", "theme": "papel", "number": "+400 AÑOS", "kicker": "Nº 6 · Kimetsu no Yaiba", "title": "Tamayo", "text": "Aparenta 19, pero ya era un demonio en tiempos de *Yoriichi*.", "images": ["tamayo.png"], "focus": [0.5, 0.2]},
+  {"type": "dato", "number": "598 AÑOS", "kicker": "Nº 5 · Monogatari", "title": "Kiss-Shot", "text": "La vampira dice tener unos *500*. Se quita casi un siglo.", "images": ["kiss-shot.png"]},
+  {"type": "dato", "theme": "papel", "number": "+1.000 AÑOS", "kicker": "Nº 4 · Bleach", "title": "Retsu Unohana", "text": "Cofundó el Gotei 13 y fue la *primera Kenpachi* hace un milenio.", "images": ["unohana.png"], "focus": [0.5, 0.2]},
+  {"type": "dato", "number": "+1.000 AÑOS", "kicker": "Nº 3 · Dragon Ball Super", "title": "Vados", "text": "Whis recuerda que entrenaron juntos *hace mil años*. Y ella es la hermana mayor.", "images": ["vados.png"], "focus": [0.5, 0.25]},
+  {"type": "dato", "theme": "papel", "number": "+1.000 AÑOS", "kicker": "Nº 2 · Sousou no Frieren", "title": "Frieren", "text": "Flamme la encontró hace más de un milenio, y *ya era la maga más fuerte* de su aldea.", "images": ["frieren.png"], "focus": [0.5, 0.42]},
+  {"type": "dato", "number": "+2.000 AÑOS", "kicker": "Nº 1 · Fate", "title": "Scáthach", "text": "Pasó *dos mil años* sin salir de la Tierra de las Sombras. No puede morir.", "images": ["scathach.png"], "focus": [0.5, 0]},
+  {"type": "lista", "kicker": "Según su edad mínima conocida", "title": "El ranking completo", "items": ["Scáthach · *+2.000*", "Frieren · *+1.000*", "Vados · *+1.000*", "Retsu Unohana · *+1.000*", "Kiss-Shot · *598*", "Tamayo · *+400*", "Lust · *unos 400*"]},
+  {"type": "cierre", "kicker": "Te toca", "title": "¿A quién añadirías?", "text": "Holo, de Spice and Wolf, también lleva *siglos* viva, pero su edad exacta no se sabe.", "images": ["cierre.png"], "actions": ["Comenta", "Guárdalo", "Síguenos"]}
+ ]
+}
