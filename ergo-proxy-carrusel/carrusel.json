@@ -1,0 +1,14 @@
+{
+ "series": "Ergo Proxy", "accent": "crimson", "theme": "noche",
+ "caption": "En Ergo Proxy casi ningún nombre es casualidad. 🧠\n\n¿Cuál de estos guiños no conocías? Te leo en comentarios.\n\nGuárdalo para tu próximo revisionado.\n\n#ErgoProxy #Anime #AnimeCyberpunk #Filosofía #ExpedienteAnime",
+ "slides": [
+  {"type": "portada", "kicker": "Caso abierto", "title": "Nada es casualidad", "text": "5 guiños ocultos en *Ergo Proxy*", "images": ["re-l-mayer.png"], "focus": [0.72, 0.3]},
+  {"type": "dato", "number": "01", "kicker": "La ciudad", "title": "Una paz sin preguntas", "text": "En *Romdo*, cada ciudadano debe cumplir su *razón de ser*.", "images": ["romdeau.png"]},
+  {"type": "dato", "number": "02", "theme": "papel", "kicker": "El virus", "title": "Cogito viene de Descartes", "text": "Los AutoReiv infectados despiertan *conciencia propia*.", "images": ["descartes.png", "autoreivs-cogito.png"], "focus": [[0.42, 0.12], [0.08, 0.5]]},
+  {"type": "cita", "title": "«Pienso, luego existo.»", "text": "René Descartes · Cogito, ergo sum", "images": ["autoreivs-cogito.png"], "focus": [0.1, 0.5]},
+  {"type": "dato", "number": "03", "kicker": "El consejo", "title": "Cuatro estatuas, cuatro pensadores", "text": "*Derrida, Lacan, Husserl y Berkeley*, con forma de esculturas de Miguel Ángel.", "images": ["estatuas-dos.png"]},
+  {"type": "dato", "number": "04", "theme": "papel", "kicker": "El código", "title": "Re-l 124C41+", "text": "Suele leerse como un homenaje a *Ralph 124C 41+*, novela de ciencia ficción de 1911.", "images": ["ralph-124c41.png"], "focus": [0.5, 0.72]},
+  {"type": "dato", "number": "05", "kicker": "El ending", "title": "Paranoid Android", "text": "El tema de *Radiohead* cierra la serie. En Hulu se cambió por licencias.", "images": ["paranoid-android.jpg"], "focus": [0.5, 0]},
+  {"type": "cierre", "kicker": "Conclusión", "title": "¿Cuál no conocías?", "text": "Ergo Proxy es un espejo incómodo: qué pasa cuando empiezas a *pensar por ti mismo*.", "images": ["romdeau.png"]}
+ ]
+}
